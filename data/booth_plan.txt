@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------- \
+----SIMULATION----------------------------------------------------------------\
+- build a simulation of ransomware attack 
+- get the back up file 
+- check if the back up is backed successfully 
+-------------------------------------------------------------------------------\
+---- REAL EXAMPLE--------------------------------------------------------------\
+- do real ransomware attack 
+- once you wipe the attack download the back up files
+-------------------------------------------------------------------------------\
+
+
+
+Booth Plan---------------
+
+- first i will talk about the significant of "Data Backup" and what is make it very important.
+
+- Then i will talk about sources or tools for backup and what could be backup like files, system, etc...
+
+- after this point, i will dive into one of the dangerous attack in history which is Ransomware Attack, and what is Ransomware attack, how could we avoid it, how backup play role in this situation. 
+
+- Last but not least, how to recover the data after "Ransomware Attack" 
